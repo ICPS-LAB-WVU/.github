@@ -2,27 +2,19 @@
 
 Welcome to the GitHub page of the **Intelligent Cyber-Physical Systems Lab (iCPS Lab)** at **West Virginia University**.
 
-Our research focuses on autonomous systems, intelligent transportation, robotics, connected vehicles, reinforcement learning, and safe cyber-physical systems.
+Under the lead of the PI, Dr. Amr El-Wakeel, The iCPS Lab hosts research on physical & embodied AI, machine learning, computer vision, and sensor fusion, with applications in intelligent, Safe, and Secure Cyber-physical & Autonomous Systems and Robotics.
 
-## Research Areas
-
-- Autonomous vehicles
-- F1TENTH autonomous racing
-- Robotics and motion planning
-- ROS 2-based vehicle control
-- Reinforcement learning for autonomous driving
-- Learning-augmented classical control
-- LiDAR perception and 3D point-cloud learning
-- V2X and connected-vehicle communication
-- Safety-aware cyber-physical systems
 
 ## Featured Projects
 
-### Learning-Augmented Autonomous Racing Controllers
+### Learning-Augmented Autonomous Vehicles, Systems & Robots in Cooperative, Competitive & Extreme Environments and Settings
 
 - [Learning to Tune Pure Pursuit in Autonomous Racing With PPO](https://github.com/ICPS-LAB-WVU/Learning-to-Tune-Pure-Pursuit-in-Autonomous-Racing-With-PPO)
 - [Dynamic Lookahead Distance via Reinforcement Learning-Based Pure Pursuit](https://github.com/ICPS-LAB-WVU/Dynamic-Lookahead-Distance-via-Reinforcement-Learning-Based-Pure-Pursuit-for-Autonomous-Racing)
 - [Trajectory-Sampling Predictive Controller](https://github.com/ICPS-LAB-WVU/Trajectory-Sampling-Predictive-Controller)
+- [Towards-Context-Aware-Autonomous-Driving-in-Degraded-Urban-Environments] (https://github.com/ICPS-LAB-WVU/Towards-Context-Aware-Autonomous-Driving-in-Degraded-Urban-Environments-using-LaneNet)
+- [Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving] (https://github.com/ICPS-LAB-WVU/Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving-Systems)
+
 
 ### Classical and Model-Based Controllers
 
@@ -32,7 +24,7 @@ Our research focuses on autonomous systems, intelligent transportation, robotics
 ### Perception and Robotics
 
 - Lane segmentation and perception projects
-- ROS 2 / F1TENTH educational and research code
+- ROS 2 / F1TENTH research & learning Frameworks
 - LiDAR and autonomous-driving experiments
 
 ## Publications and Citation
