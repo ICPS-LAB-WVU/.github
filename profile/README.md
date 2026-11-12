@@ -11,14 +11,14 @@ Under the lead of the PI, Dr. Amr El-Wakeel, The iCPS Lab hosts research on phys
 
 - [Learning to Tune Pure Pursuit in Autonomous Racing With PPO](https://github.com/ICPS-LAB-WVU/Learning-to-Tune-Pure-Pursuit-in-Autonomous-Racing-With-PPO)
 - [Dynamic Lookahead Distance via Reinforcement Learning-Based Pure Pursuit](https://github.com/ICPS-LAB-WVU/Dynamic-Lookahead-Distance-via-Reinforcement-Learning-Based-Pure-Pursuit-for-Autonomous-Racing)
-- [Trajectory-Sampling Predictive Controller](https://github.com/ICPS-LAB-WVU/Trajectory-Sampling-Predictive-Controller)
-- [Towards-Context-Aware-Autonomous-Driving-in-Degraded-Urban-Environments] (https://github.com/ICPS-LAB-WVU/Towards-Context-Aware-Autonomous-Driving-in-Degraded-Urban-Environments-using-LaneNet)
-- [Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving] (https://github.com/ICPS-LAB-WVU/Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving-Systems)
+- [Towards-Context-Aware-Autonomous-Driving-in-Degraded-Urban-Environments](https://github.com/ICPS-LAB-WVU/Towards-Context-Aware-Autonomous-Driving-in-Degraded-Urban-Environments-using-LaneNet)
+- [Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving](https://github.com/ICPS-LAB-WVU/Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving-Systems)
 
 
 ### Classical and Model-Based Controllers
 
 - [MPC Path Tracking Controller](https://github.com/ICPS-LAB-WVU/MPC)
+- [Trajectory-Sampling Predictive Controller](https://github.com/ICPS-LAB-WVU/Trajectory-Sampling-Predictive-Controller)
 - [LQR Path Tracking Controller](https://github.com/ICPS-LAB-WVU/LQR)
 
 ### Perception and Robotics
