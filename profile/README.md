@@ -13,7 +13,7 @@ Under the lead of the PI, Dr. Amr El-Wakeel, The iCPS Lab hosts research on phys
 - [Dynamic Lookahead Distance via Reinforcement Learning-Based Pure Pursuit](https://github.com/ICPS-LAB-WVU/Dynamic-Lookahead-Distance-via-Reinforcement-Learning-Based-Pure-Pursuit-for-Autonomous-Racing)
 - [Towards-Context-Aware-Autonomous-Driving-in-Degraded-Urban-Environments](https://github.com/ICPS-LAB-WVU/Towards-Context-Aware-Autonomous-Driving-in-Degraded-Urban-Environments-using-LaneNet)
 - [Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving](https://github.com/ICPS-LAB-WVU/Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving-Systems)
-- [Adaptive Vehicle BEV Transformation (AVBT)](https://github.com/ICPS-LAB-WVU/Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving-Systems](https://github.com/ICPS-LAB-WVU/AVBT-Sim2Real)
+- [Adaptive Vehicle BEV Transformation](https://github.com/ICPS-LAB-WVU/Adversarial-Robustness-Analysis-of-Cloud-Assisted-Autonomous-Driving-Systems](https://github.com/ICPS-LAB-WVU/AVBT-Sim2Real)
 
 
 ### Classical and Model-Based Controllers
