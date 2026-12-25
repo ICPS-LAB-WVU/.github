@@ -24,9 +24,9 @@ Under the lead of the PI, Dr. Amr El-Wakeel, The iCPS Lab hosts research on phys
 
 ### Perception and Robotics
 
-- Lane segmentation and perception projects
-- ROS 2 / F1TENTH research & learning Frameworks
-- LiDAR and autonomous-driving experiments
+- [Lane segmentation and perception projects](https://github.com/ICPS-LAB-WVU/Lane-Segmentation)
+- [ROS 2 / F1TENTH research & learning Frameworks]
+- [LiDAR and autonomous-driving experiments]
 
 ## Publications and Citation
 
