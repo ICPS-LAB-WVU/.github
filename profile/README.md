@@ -28,6 +28,10 @@ Under the lead of the PI, Dr. Amr El-Wakeel, The iCPS Lab hosts research on phys
 - [ROS 2 / F1TENTH research & learning Frameworks]
 - [LiDAR and autonomous-driving experiments]
 
+### Intelligent and Safe Robotics Course
+
+- [Course Overview and Laboratory Assignments](https://github.com/ICPS-LAB-WVU/Intelligent-and-Safe-Robotics-Course)
+  
 ## Publications and Citation
 
 Several repositories in this organization are associated with peer-reviewed research papers. If you use any repository in your research, please check the repository README and `CITATION.cff` file for the correct citation.
