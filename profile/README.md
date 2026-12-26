@@ -24,9 +24,9 @@ Under the lead of the PI, Dr. Amr El-Wakeel, The iCPS Lab hosts research on phys
 
 ### Perception and Robotics
 
-- [Lane segmentation and perception projects](https://github.com/ICPS-LAB-WVU/Lane-Segmentation)
-- [ROS 2 / F1TENTH research & learning Frameworks]
-- [LiDAR and autonomous-driving experiments]
+- [Lane Segmentation and Perception Projects](https://github.com/ICPS-LAB-WVU/Lane-Segmentation)
+- [Duckietown: Object Detection, Tracking, and Autonomous Lane Following](https://github.com/ICPS-LAB-WVU/Duckietown-Detection-Tracking-Lane-Following)
+- [Real-Time Analysis of YOLOv12 and RT-DETR for Object Detection in Autonomous Driving](https://github.com/ICPS-LAB-WVU/Real-Time-YOLOv12-RTDETR-Autonomous-Driving)
 
 ### Intelligent and Safe Robotics Course
 
